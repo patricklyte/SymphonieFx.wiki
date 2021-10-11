@@ -4,7 +4,7 @@
 * 64 Voices
 * Dsp
 * Audio Rendering as 16 Bit Wav or flac 24 Bit
-* VST 2.x support
+* VST 2.x support https://github.com/patricklyte/SymphonieFx/wiki/VST-Support
 
 **Screenshots**
 
