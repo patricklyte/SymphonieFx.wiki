@@ -1,6 +1,12 @@
 # VST with SymphonieFx
 
-This is a beta feature for testing only. You can use them as normal samples, load and save songs.
+This is a beta feature for testing only at the moment. It works with 32 and 64 bit vst 2.x instruments on Windows 10.
+It is unknown if it works on other os or os versions. 
+
+You can use vst instruments as normal samples, load and save songs using them.
 But rendering does not work at the moment.
+
+Prequisites:
+Windows: copy vstsupport libs to c:\windows\system32
 
 To load a vst instrument you just click Load Sample, but select a *.dll instead of a sample.
