@@ -1,4 +1,12 @@
-Welcome to the **SymphonieFx**
+# Welcome to the SymphonieFx
+
+**Features**
+* 64 Voices
+* Dsp
+* Audio Rendering as 16 Bit Wav or flac 24 Bit
+* VST 2.x support
+
+**Screenshots**
 
 ![View with Scopes](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-Screenshot-Scope.PNG)
 
