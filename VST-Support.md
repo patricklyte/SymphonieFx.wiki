@@ -7,6 +7,7 @@ You can use vst instruments as normal samples, load and save songs using them.
 But rendering does not work at the moment.
 
 Prequisites:
+
 Windows: copy vstsupport libs to c:\windows\system32
 
 To load a vst instrument you just click Load Sample, but select a *.dll instead of a sample.
