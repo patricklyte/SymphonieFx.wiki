@@ -1,5 +1,7 @@
 Welcome to the **SymphonieFx**
 
-![](z:\Java\Projects\SymphonieJavaFxMaven\pics\Symphonie-Screenshot-Scope.PNG)
+![View with Scopes](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-Screenshot-Scope.PNG)
+
+![Track View](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-Screenshot-Tracks.PNG)
 
 
