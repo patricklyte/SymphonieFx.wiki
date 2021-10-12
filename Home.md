@@ -1,4 +1,4 @@
-# Welcome to the SymphonieFx
+# Welcome to SymphonieFx (c) Patrick Meng 2021 (mpdevoo@gmail.com)
 
 **Features**
 * 64 Voices
