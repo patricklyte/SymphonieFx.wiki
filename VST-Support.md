@@ -1,9 +1,9 @@
 # VST with SymphonieFx
 
 This is a beta feature for testing only at the moment. It works with 32 and 64 bit vst 2.x instruments on Windows 10.
-It is unknown if it works on other os or os versions. 
+It is unknown if it works on other os or os versions. Using a 32 bit java runtime you can use 32 bit vst instruments, running the same jar by a 64 bit java runtime you can use 64 bit vst instruments.
 
-You can use vst instruments as normal samples, load and save songs using them.
+You can use vst instruments the same way as you use samples, loading and saving songs using them works.
 But rendering does not work at the moment.
 
 Prequisites Windows:
