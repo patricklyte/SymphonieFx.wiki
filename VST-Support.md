@@ -11,3 +11,6 @@ Prequisites Windows:
 Copy the *.dll from vstsupport libs to c:\windows\system32
 
 To load a vst instrument you just click Load Sample, but select a *.dll instead of a sample.
+
+
+Using (commercial) Vst instruments in songs can be a heavy drawback at the moment if you intend to distribute your song in module format as a lot of Vst components are bound to a certain installation and there often is no free player for that component which can be freely distributed or obtained.
