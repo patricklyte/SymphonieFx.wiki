@@ -20,6 +20,7 @@ SymphonieFx is a JavaFx implementation of Symphonie developed in the 90s for Ami
 
 ![Track View](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-Screenshot-Tracks.PNG)
 
+![Track View](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-Rendering.PNG)
 
 ## Smooth Audio Output
 For smooth audio output you possibly have to highen the task prority in taskmanager/details (Windows)
