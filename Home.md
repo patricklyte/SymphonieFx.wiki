@@ -24,5 +24,5 @@ SymphonieFx is a JavaFx implementation of Symphonie developed in the 90s for Ami
 ## Smooth Audio Output
 For smooth audio output you possibly have to highen the task prority in taskmanager/details (Windows)
 
-
+## History
 This is a remake of the old Java sourcecode from 2005 which used Java Swing as ui framework. This new release has the complete frontend replaced with JavaFx. Loading and saving of songs has also been completely rewritten from scratch now using XML as song format and Zip as song container format. By using zip as container you have direct access to all song components without the need to e.g. extract samples.
