@@ -19,6 +19,7 @@ For smooth audio output you possibly have to highen the task prority in taskmana
 
 ## Screenshots
 ![View with Scopes](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-Screenshot-Scope.PNG)
+![View with Scopes](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-RoomDesigner.PNG)
 ![Track View](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-Screenshot-Tracks.PNG)
 ![Track View](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-Rendering.PNG)
 ![Track View](https://github.com/patricklyte/SymphonieFx/blob/master/pics/Symphonie-VST.PNG)
