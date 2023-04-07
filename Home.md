@@ -1,7 +1,7 @@
 # Welcome to SymphonieFx
 (c) Patrick Meng 2023, mpdevoo(at)gmail.com
 
-SymphonieFx is a JavaFx implementation of Symphonie developed in the 90s for Amiga Computers. You use it for composing songs based on samples and vst instruments. This is work in progress. Loading of SymMods works pretty well already. Rendering of songs, too. Editing is in alpha stage. 
+SymphonieFx is a JavaFx implementation of Symphonie developed in the 90s for Amiga Computers. You use it for composing songs based on samples and vst instruments. This is work in progress. Loading of SymMods works pretty well already. Rendering of songs, too. Editing is in alpha stage.
 
 ## Features
 * 64 Voices (just a virtual limit, can be changed as wished)
