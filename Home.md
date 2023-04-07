@@ -11,7 +11,7 @@ SymphonieFx is a JavaFx implementation of Symphonie developed in the 90s for Ami
 * VST 2.x instrument support https://github.com/patricklyte/SymphonieFx/wiki/VST-Support
 
 ## Technologies
-* Java 1.8, running up to Java 20
+* Java 1.8, running up to Java 20 (latest release is in develop branch using java 20)
 * JavaFx
 * Zip/Xml as Fileformat
 
