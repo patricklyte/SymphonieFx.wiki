@@ -6,7 +6,7 @@ SymphonieFx is a JavaFx implementation of Symphonie developed in the 90s for Ami
 ## Features
 * 64 Voices (just a virtual limit, can be changed as wished)
 * Dsp
-* Audio Rendering as 16 Bit Wav or 24 Bit Flac, Soundengine in 64 Bit Floating Point
+* 64 Bit FP Soundengine, Audio Rendering as 16 Bit Wav or 24 Bit Flac, 
   per sample fx processing instead of per event resulting in much smoother volume changes e.g.
 * VST 2.x instrument support https://github.com/patricklyte/SymphonieFx/wiki/VST-Support
 
