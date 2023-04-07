@@ -4,7 +4,7 @@
 SymphonieFx is a JavaFx implementation of Symphonie developed in the 90s for Amiga Computers. You use it for composing songs based on samples and vst instruments. This is work in progress. Loading of SymMods works pretty well already. Rendering of songs, too. Editing is in alpha stage. 
 
 ## Features
-* 64 Voices
+* 64 Voices (just a virtual limit, can be changed as wished)
 * Dsp
 * Audio Rendering as 16 Bit Wav or 24 Bit Flac, Soundengine in 64 Bit Floating Point
   per sample fx processing instead of per event resulting in much smoother volume changes e.g.
