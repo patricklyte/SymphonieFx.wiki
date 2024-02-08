@@ -1,4 +1,4 @@
-**You use a java release which has javafx integreated already like**
+**You use a java release which has javafx integreated already like JRE/JDK Azul Zulu **
 
 https://www.azul.com
 
