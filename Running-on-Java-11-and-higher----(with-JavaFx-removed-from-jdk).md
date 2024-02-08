@@ -2,6 +2,6 @@
 
 https://www.azul.com
 
-**The following VM Options need to be added with later java versions which no longer have javafx include**
+**Or you set the following VM Options for java versions which no longer have javafx include**
 
 --module-path "pathtojavafx"\javafx17\lib --add-modules=javafx.controls,javafx.fxml
